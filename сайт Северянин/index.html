@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игорь Северянин — Главная</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Игорь Северянин</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Главная</a></li>
+                    <li><a href="works.html" class="nav-link">Творчество</a></li>
+                    <li><a href="bio.html" class="nav-link">Биография</a></li>
+                    <li><a href="quotes.html" class="nav-link">Цитаты</a></li>
+                    <li><a href="gallery.html" class="nav-link">Галерея</a></li>
+                    <li><a href="about.html" class="nav-link">О сайте</a></li>
+                </ul>
+                <button class="burger-menu" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image">
+                        <img src="images/severyanin-main.jpg" alt="Игорь Северянин" onerror="this.style.display='none'; this.parentNode.style.background='linear-gradient(135deg, #1a1a2e, #16213e)'; this.parentNode.innerHTML += '<i class=\'fas fa-feather-alt\' style=\'font-size: 8rem; color: rgba(212, 175, 55, 0.3);\'></i>';">
+                    </div>
+                </div>
+                <div class="hero-text">
+                    <blockquote class="hero-quote">
+                        <p>«Я, гений Игорь Северянин,<br>Своей победой упоен:<br>Я повсеградно оэкранен!<br>Я повсесердно утвержден!»</p>
+                        <cite>— Из «Пролога» к сборнику «Громокипящий кубок», 1913</cite>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section class="intro">
+            <div class="container">
+                <div class="intro-card">
+                    <h2 class="section-title">Король поэтов Серебряного века</h2>
+                    <p class="intro-text">Игорь Северянин (настоящее имя — Игорь Васильевич Лотарёв) — выдающийся русский поэт Серебряного века, основатель эгофутуризма. Его творчество отличается изысканной музыкальностью, смелым словотворчеством и утончённой иронией. В 1918 году на поэтическом вечере в Политехническом музее он был провозглашён «Королём поэтов», опередив самого Владимира Маяковского. Его поэзия — это мир грёз, шампанского, ананасов и изысканных дам, но за внешней лёгкостью скрывается глубокая лирика и трагическое мироощущение.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="navigation-tiles">
+            <div class="container">
+                <div class="tiles-grid">
+                    <a href="works.html" class="tile">
+                        <div class="tile-icon"><i class="fas fa-feather-alt"></i></div>
+                        <h3 class="tile-title">Творчество</h3>
+                        <p class="tile-desc">Стихотворения поэта</p>
+                    </a>
+                    <a href="bio.html" class="tile">
+                        <div class="tile-icon"><i class="fas fa-user"></i></div>
+                        <h3 class="tile-title">Биография</h3>
+                        <p class="tile-desc">Жизненный путь</p>
+                    </a>
+                    <a href="quotes.html" class="tile">
+                        <div class="tile-icon"><i class="fas fa-quote-right"></i></div>
+                        <h3 class="tile-title">Цитаты</h3>
+                        <p class="tile-desc">Избранные строки</p>
+                    </a>
+                    <a href="gallery.html" class="tile">
+                        <div class="tile-icon"><i class="fas fa-images"></i></div>
+                        <h3 class="tile-title">Галерея</h3>
+                        <p class="tile-desc">Фотографии</p>
+                    </a>
+                    <a href="about.html" class="tile">
+                        <div class="tile-icon"><i class="fas fa-cog"></i></div>
+                        <h3 class="tile-title">О сайте</h3>
+                        <p class="tile-desc">Информация</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Сайт посвящён творчеству Игоря Северянина &copy; 2024</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.burger-menu').addEventListener('click', function() {
+            document.querySelector('.nav-list').classList.toggle('active');
+            this.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О сайте — Игорь Северянин</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Игорь Северянин</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="works.html" class="nav-link">Творчество</a></li>
+                    <li><a href="bio.html" class="nav-link">Биография</a></li>
+                    <li><a href="quotes.html" class="nav-link">Цитаты</a></li>
+                    <li><a href="gallery.html" class="nav-link">Галерея</a></li>
+                    <li><a href="about.html" class="nav-link active">О сайте</a></li>
+                </ul>
+                <button class="burger-menu" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">О сайте</h1>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="container">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h2 class="about-title">Об авторе проекта</h2>
+                    <p class="about-text">Данный сайт подготовил студент 1 курса Череповецкого Государственного Университета, группы 1ПИб-02-3оп-25, Речкунов Юрий Михайлович, в рамках курсовой работы по Web-программированию. Сайт создан для домашнего ознакомительного просмотра и не преследует коммерческих целей. Все использованные материалы являются общедоступными и применяются исключительно в образовательных целях для демонстрации навыков веб-дизайна и вёрстки. Проект посвящён творчеству выдающегося русского поэта Серебряного века Игоря Северянина, чьё литературное наследие продолжает вдохновлять новые поколения читателей.</p>
+                </div>
+
+                <div class="social-card">
+                    <h3 class="social-title">Мои соцсети</h3>
+                    <div class="social-links">
+                        <a class="social-link telegram" aria-label="Telegram">
+                            <i class="fab fa-telegram-plane"></i>
+                            <span>@BIG_SWAG_777</span>
+                        </a>
+                        <a href="https://vk.com/id750214864" class="social-link vk" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте">
+                            <i class="fab fa-vk"></i>
+                            <span>vk.com/id750214864</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Сайт посвящён творчеству Игоря Северянина &copy; 2024</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.burger-menu').addEventListener('click', function() {
+            document.querySelector('.nav-list').classList.toggle('active');
+            this.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
